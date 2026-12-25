@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GenGet-only strings, kept separate from upstream translations -->
+<resources>
+    <string name="genget_home_hint">Paste a video link or search to get started</string>
+</resources>

@@ -303,7 +303,7 @@
     <TextView
         android:id="@+id/home_empty_hint"
         style="@style/Widget.GenGet.HomeHint"
-        android:text="@string/search_hint"
+        android:text="@string/genget_home_hint"
         android:visibility="gone" />
 
     <LinearLayout

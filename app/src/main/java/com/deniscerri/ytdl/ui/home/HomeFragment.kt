@@ -233,6 +233,8 @@ class HomeFragment : Fragment(), HomeAdapter.OnItemClickListener, SearchSuggesti
                 val firstResult = resultViewModel.firstResult.value;
 
                 progressBar.isVisible = loadingItems && size > 0
+                // GenGet: friendly hint while the home list is empty
+                view.findViewById<View>(R.id.home_empty_hint)?.isVisible = size == 0 && !loadingItems
                 if(resultViewModel.repository.itemCount.value > 1 || resultViewModel.repository.itemCount.value == -1){
                     showDownloadAllFab = size > 1 && firstResult!!.playlistTitle.isNotEmpty() && !loadingItems
                     downloadAllFab!!.isVisible = showDownloadAllFab
@@ -257,6 +259,7 @@ class HomeFragment : Fragment(), HomeAdapter.OnItemClickListener, SearchSuggesti
             resultViewModel.totalCount.collectLatest {
                 totalCount = it
                 searchBar?.menu?.findItem(R.id.select_range)?.isVisible = it >= 3
+                view.findViewById<View>(R.id.home_empty_hint)?.isVisible = it == 0 && !loadingItems
             }
         }
 
@@ -342,6 +345,7 @@ class HomeFragment : Fragment(), HomeAdapter.OnItemClickListener, SearchSuggesti
 
                     loadingItems = res.processing
                     progressBar.isVisible = loadingItems && totalCount > 0
+                    view.findViewById<View>(R.id.home_empty_hint)?.isVisible = totalCount == 0 && !loadingItems
                     if (res.processing){
                         recyclerView?.setPadding(0,0,0,0)
                         shimmerCards!!.startShimmer()
