@@ -44,6 +44,10 @@
 
         <com.google.android.material.navigationrail.NavigationRailView
             android:id="@+id/bottomNavigationView"
+            android:background="?attr/colorSurfaceContainerLow"
+            app:elevation="0dp"
+            app:itemTextAppearanceActive="?attr/textAppearanceLabelMedium"
+            app:itemTextAppearanceInactive="?attr/textAppearanceLabelMedium"
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
             app:layout_constraintBottom_toBottomOf="parent"

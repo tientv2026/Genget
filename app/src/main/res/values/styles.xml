@@ -1,4 +1,197 @@
 <resources>
+    <style name="GenGetThemeDefaults" parent="Theme.Material3Expressive.DayNight.NoActionBar">
+        <item name="android:fontFamily">@font/be_vietnam_pro</item>
+        <item name="fontFamily">@font/be_vietnam_pro</item>
+        <item name="textAppearanceDisplayLarge">@style/TextAppearance.GenGet.DisplayLarge</item>
+        <item name="textAppearanceDisplayMedium">@style/TextAppearance.GenGet.DisplayMedium</item>
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.GenGet.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.GenGet.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.GenGet.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.GenGet.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.GenGet.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.GenGet.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.GenGet.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.GenGet.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.GenGet.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.GenGet.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.GenGet.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.GenGet.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.GenGet.LabelSmall</item>
+        <item name="textAppearanceDisplayLargeEmphasized">?attr/textAppearanceDisplayLarge</item>
+        <item name="textAppearanceDisplayMediumEmphasized">?attr/textAppearanceDisplayMedium</item>
+        <item name="textAppearanceDisplaySmallEmphasized">?attr/textAppearanceDisplaySmall</item>
+        <item name="textAppearanceHeadlineLargeEmphasized">?attr/textAppearanceHeadlineLarge</item>
+        <item name="textAppearanceHeadlineMediumEmphasized">?attr/textAppearanceHeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmallEmphasized">?attr/textAppearanceHeadlineSmall</item>
+        <item name="textAppearanceTitleLargeEmphasized">?attr/textAppearanceTitleLarge</item>
+        <item name="textAppearanceTitleMediumEmphasized">?attr/textAppearanceTitleMedium</item>
+        <item name="textAppearanceTitleSmallEmphasized">?attr/textAppearanceTitleSmall</item>
+        <item name="textAppearanceBodyLargeEmphasized">@style/TextAppearance.GenGet.BodyLarge.Emphasized</item>
+        <item name="textAppearanceBodyMediumEmphasized">@style/TextAppearance.GenGet.BodyMedium.Emphasized</item>
+        <item name="textAppearanceBodySmallEmphasized">@style/TextAppearance.GenGet.BodySmall.Emphasized</item>
+        <item name="textAppearanceLabelLargeEmphasized">?attr/textAppearanceLabelLarge</item>
+        <item name="textAppearanceLabelMediumEmphasized">?attr/textAppearanceLabelMedium</item>
+        <item name="textAppearanceLabelSmallEmphasized">?attr/textAppearanceLabelSmall</item>
+        <item name="materialCardViewStyle">@style/Widget.GenGet.Card</item>
+        <item name="materialButtonStyle">@style/Widget.GenGet.Button</item>
+        <item name="chipStyle">@style/Widget.GenGet.Chip</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/ShapeAppearance.GenGet.Sheet</item>
+        <item name="dialogCornerRadius">@dimen/genget_sheet_radius</item>
+    </style>
+
+    <!-- Static faces keep the intended weights on Android 7 and 8. -->
+    <style name="TextAppearance.GenGet.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="android:fontFamily">@font/be_vietnam_pro_semibold</item>
+        <item name="fontFamily">@font/be_vietnam_pro_semibold</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="android:fontFamily">@font/be_vietnam_pro_semibold</item>
+        <item name="fontFamily">@font/be_vietnam_pro_semibold</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:fontFamily">@font/be_vietnam_pro_semibold</item>
+        <item name="fontFamily">@font/be_vietnam_pro_semibold</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/be_vietnam_pro_semibold</item>
+        <item name="fontFamily">@font/be_vietnam_pro_semibold</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/be_vietnam_pro_semibold</item>
+        <item name="fontFamily">@font/be_vietnam_pro_semibold</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/be_vietnam_pro_semibold</item>
+        <item name="fontFamily">@font/be_vietnam_pro_semibold</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/be_vietnam_pro_semibold</item>
+        <item name="fontFamily">@font/be_vietnam_pro_semibold</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/be_vietnam_pro_semibold</item>
+        <item name="fontFamily">@font/be_vietnam_pro_semibold</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:fontFamily">@font/be_vietnam_pro_semibold</item>
+        <item name="fontFamily">@font/be_vietnam_pro_semibold</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/be_vietnam_pro</item>
+        <item name="fontFamily">@font/be_vietnam_pro</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/be_vietnam_pro</item>
+        <item name="fontFamily">@font/be_vietnam_pro</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/be_vietnam_pro</item>
+        <item name="fontFamily">@font/be_vietnam_pro</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.BodyLarge.Emphasized">
+        <item name="android:fontFamily">@font/be_vietnam_pro_medium</item>
+        <item name="fontFamily">@font/be_vietnam_pro_medium</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.BodyMedium.Emphasized">
+        <item name="android:fontFamily">@font/be_vietnam_pro_medium</item>
+        <item name="fontFamily">@font/be_vietnam_pro_medium</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.BodySmall.Emphasized">
+        <item name="android:fontFamily">@font/be_vietnam_pro_medium</item>
+        <item name="fontFamily">@font/be_vietnam_pro_medium</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/be_vietnam_pro_medium</item>
+        <item name="fontFamily">@font/be_vietnam_pro_medium</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/be_vietnam_pro_medium</item>
+        <item name="fontFamily">@font/be_vietnam_pro_medium</item>
+    </style>
+
+    <style name="TextAppearance.GenGet.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/be_vietnam_pro_medium</item>
+        <item name="fontFamily">@font/be_vietnam_pro_medium</item>
+    </style>
+
+    <style name="ShapeAppearance.GenGet.Sheet" parent="ShapeAppearance.Material3.Corner.ExtraLarge">
+        <item name="cornerSize">@dimen/genget_sheet_radius</item>
+    </style>
+
+    <style name="ShapeAppearance.GenGet.Card" parent="ShapeAppearance.Material3.Corner.Large">
+        <item name="cornerSize">@dimen/genget_card_radius</item>
+    </style>
+
+    <style name="Widget.GenGet.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="shapeAppearance">@style/ShapeAppearance.GenGet.Card</item>
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainer</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <style name="Widget.GenGet.Button" parent="Widget.Material3Expressive.Button">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.Full</item>
+    </style>
+
+    <style name="Widget.GenGet.Chip" parent="Widget.Material3.Chip.Assist">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.Full</item>
+    </style>
+
+    <style name="Widget.GenGet.Filter" parent="Widget.Material3.Chip.Filter">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.Full</item>
+    </style>
+
+    <style name="Widget.GenGet.Download" parent="Widget.Material3.ExtendedFloatingActionButton.Icon.Tertiary">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.Full</item>
+        <item name="backgroundTint">?attr/colorTertiaryContainer</item>
+        <item name="android:textColor">?attr/colorOnTertiaryContainer</item>
+        <item name="iconTint">?attr/colorOnTertiaryContainer</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Widget.GenGet.MoreRow" parent="">
+        <item name="android:textAppearance">?attr/textAppearanceBodyLarge</item>
+        <item name="android:fontFamily">@font/be_vietnam_pro_medium</item>
+        <item name="fontFamily">@font/be_vietnam_pro_medium</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingStart">@dimen/genget_gutter</item>
+        <item name="android:paddingEnd">@dimen/genget_gutter</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:drawablePadding">20dp</item>
+        <item name="drawableTint">?attr/colorPrimary</item>
+    </style>
+
+    <style name="Widget.GenGet.Badge" parent="">
+        <item name="android:textAppearance">?attr/textAppearanceLabelMedium</item>
+        <item name="android:textColor">?attr/colorOnSecondaryContainer</item>
+        <item name="drawableTint">?attr/colorOnSecondaryContainer</item>
+        <item name="android:background">@drawable/rounded_corner</item>
+        <item name="android:backgroundTint">?attr/colorSecondaryContainer</item>
+        <item name="android:paddingStart">6dp</item>
+        <item name="android:paddingEnd">6dp</item>
+        <item name="android:minHeight">22dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginEnd">4dp</item>
+    </style>
+
     <style name="Theme.BottomSheet" parent="BaseTheme">
         <item name="windowNoTitle">true</item>
         <item name="android:windowBackground">@android:color/transparent</item>

@@ -2,4 +2,9 @@
 <resources>
     <dimen name="elevation_6dp">6dp</dimen>
     <dimen name="elevation_2dp">2dp</dimen>
+    <dimen name="genget_card_radius">20dp</dimen>
+    <dimen name="genget_sheet_radius">28dp</dimen>
+    <dimen name="genget_gutter">16dp</dimen>
+    <dimen name="genget_card_inset">12dp</dimen>
+    <dimen name="genget_card_gap_half">6dp</dimen>
 </resources>
