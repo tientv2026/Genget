@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="genget_home_hint">Dán liên kết video hoặc tìm kiếm để bắt đầu</string>
+    <string name="genget_welcome_title">Chào mừng đến với GenGet</string>
+    <string name="genget_welcome_subtitle">Tải video và nhạc từ YouTube, TikTok, Facebook và hơn 1.000 trang web khác về điện thoại. Cùng thiết lập nhanh nhé.</string>
 </resources>

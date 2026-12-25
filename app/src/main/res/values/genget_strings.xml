@@ -2,4 +2,6 @@
 <!-- GenGet-only strings, kept separate from upstream translations -->
 <resources>
     <string name="genget_home_hint">Paste a video link or search to get started</string>
+    <string name="genget_welcome_title">Welcome to GenGet</string>
+    <string name="genget_welcome_subtitle">Download videos and music from YouTube, TikTok, Facebook and over 1,000 other sites to your phone. Let’s get you set up.</string>
 </resources>
