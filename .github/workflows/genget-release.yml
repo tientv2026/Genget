@@ -1,0 +1,56 @@
+name: GenGet release
+
+# Push a tag like v1.9.2 (or v1.9.2.1 for GenGet-only fixes) to publish a
+# GitHub release. Installed GenGet apps find it through UpdateUtil.RELEASES_URL
+# and offer the update in-app.
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions: {}
+
+jobs:
+  build:
+    if: github.repository == 'tientv2026/Genget'
+    permissions:
+      contents: read
+    uses: ./.github/workflows/android.yml
+    secrets: inherit
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: "YTDLnis APK release github generated"
+          path: apks
+          merge-multiple: true
+
+      - name: Write notes
+        run: |
+          prev=$(git tag -l 'v*' --sort=-v:refname | grep -vx "$GITHUB_REF_NAME" | head -n1)
+          {
+            echo "## Thay đổi"
+            git log --no-merges --pretty='* %s (%h)' ${prev:+$prev..}HEAD | head -60
+          } > notes.md
+          cat notes.md
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls apks
+          pre=""
+          case "$GITHUB_REF_NAME" in *beta*) pre="--prerelease";; esac
+          gh release create "$GITHUB_REF_NAME" apks/*.apk $pre \
+            --title "GenGet $GITHUB_REF_NAME" \
+            --notes-file notes.md
