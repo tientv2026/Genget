@@ -14,6 +14,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/welcome_updates_title"
+            android:textColor="?attr/colorOnSurface"
             android:textAppearance="?attr/textAppearanceHeadlineMedium" />
 
         <TextView
@@ -21,6 +22,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:text="@string/welcome_updates_summary"
+            android:textColor="?attr/colorOnSurfaceVariant"
             android:textAppearance="?attr/textAppearanceBodyLarge" />
 
         <TextView
@@ -31,8 +33,7 @@
             android:layout_marginTop="24dp"
             android:text="@string/app"
             android:textAppearance="?attr/textAppearanceTitleSmall"
-            android:textColor="?android:attr/colorAccent"
-            android:textStyle="bold" />
+            android:textColor="?attr/colorPrimary" />
 
         <include
             android:id="@+id/update_app"
@@ -45,8 +46,7 @@
             android:layout_marginTop="24dp"
             android:text="@string/ytdlp"
             android:textAppearance="?attr/textAppearanceTitleSmall"
-            android:textColor="?android:attr/colorAccent"
-            android:textStyle="bold" />
+            android:textColor="?attr/colorPrimary" />
 
         <include
             android:id="@+id/update_ytdl"
@@ -76,8 +76,7 @@
             android:layout_marginTop="24dp"
             android:text="@string/background"
             android:textAppearance="?attr/textAppearanceTitleSmall"
-            android:textColor="?android:attr/colorAccent"
-            android:textStyle="bold" />
+            android:textColor="?attr/colorPrimary" />
 
         <include
             android:id="@+id/background_update_check"

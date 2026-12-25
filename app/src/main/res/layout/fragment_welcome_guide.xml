@@ -27,6 +27,7 @@
             android:layout_marginTop="24dp"
             android:gravity="center"
             android:text="@string/welcome_guide_title"
+            android:textColor="?attr/colorOnSurface"
             android:textAppearance="?attr/textAppearanceHeadlineMedium" />
 
         <TextView
@@ -35,11 +36,13 @@
             android:layout_marginTop="12dp"
             android:gravity="center"
             android:text="@string/welcome_guide_summary"
+            android:textColor="?attr/colorOnSurfaceVariant"
             android:textAppearance="?attr/textAppearanceBodyLarge" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/open_guide"
-            style="@style/Widget.Material3Expressive.Button.TonalButton"
+            android:minHeight="52dp"
+            style="@style/Widget.GenGet.Button"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="32dp"
