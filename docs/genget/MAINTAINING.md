@@ -5,7 +5,9 @@ GenGet là fork của [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis
 ## Nguyên tắc
 - Chỉ đổi `applicationId` thành `com.tientv.genget`; `namespace` và package Kotlin vẫn là `com.deniscerri.ytdl` để gộp bản sửa lỗi từ upstream dễ.
 - Đổi thương hiệu bằng `scripts/genget-rebrand.sh` (chạy lại được nhiều lần).
-- Code riêng của GenGet để ở file riêng (`GenGetDefaults.kt`, `docs/genget/`, `.github/workflows/genget-release.yml`).
+- Code riêng của GenGet để ở file riêng (`GenGetDefaults.kt`, `values*/genget_strings.xml`, `docs/genget/`, `.github/workflows/genget-release.yml`).
+- Thương hiệu: logo ô mực `#111318`, hình trắng, chấm đỏ `#E03A2C` (cùng họ TienTV/GenKey); SVG gốc `docs/genget/icon.svg`, `icon-light.svg`. Theme mặc định `Theme.GenGet` (đen + đỏ).
+- Bản dịch tiếng Việt đã rà toàn bộ (Codex, 2026-12-25). Khi gộp upstream có thể xung đột ở `values-vi/strings.xml`: giữ bản GenGet, thêm chuỗi mới của upstream.
 
 ## Gộp bản mới từ upstream
 ```bash
