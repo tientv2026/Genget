@@ -38,7 +38,7 @@ class App : Application() {
 
         val sharedPreferences =  PreferenceManager.getDefaultSharedPreferences(this@App)
         setDefaultValues()
-        applyGenGetDefaultLocale(sharedPreferences)
+        applyGenGetDefaultLocale(this, sharedPreferences)
         ThemeUtil.init(this)
 
         val processName = getProcessNameImpl()
