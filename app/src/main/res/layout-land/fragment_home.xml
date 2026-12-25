@@ -36,6 +36,7 @@
 
             <View
                 android:id="@+id/chipGroupDivider"
+                android:background="?attr/colorOutlineVariant"
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 style="@style/Divider.Vertical"/>
@@ -59,7 +60,7 @@
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/init_search_query"
-                    style="?attr/materialIconButtonStyle"
+                    style="?attr/materialIconButtonFilledStyle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_margin="12dp"
@@ -129,9 +130,11 @@
 
             <com.google.android.material.search.SearchBar
                 android:id="@+id/search_bar"
+                app:strokeWidth="1dp"
+                app:strokeColor="?attr/colorOutlineVariant"
                 android:textAppearance="?attr/textAppearanceBodyLarge"
                 app:elevation="0dp"
-                app:backgroundTint="?attr/colorSurfaceContainerHigh"
+                app:backgroundTint="?attr/colorSurfaceContainer"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:gravity="center_horizontal"
@@ -296,6 +299,12 @@
 
 
 
+
+    <TextView
+        android:id="@+id/home_empty_hint"
+        style="@style/Widget.GenGet.HomeHint"
+        android:text="@string/search_hint"
+        android:visibility="gone" />
 
     <LinearLayout
         android:id="@+id/home_fabs"

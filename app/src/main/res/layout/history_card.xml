@@ -7,7 +7,8 @@
 <RelativeLayout
         android:layout_width="0dp"
         android:layout_height="0dp"
-        app:layout_constraintDimensionRatio="H,2.4:1"
+        app:layout_constraintDimensionRatio="H,2.2:1"
+        app:layout_constraintHeight_min="144dp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent">
@@ -16,14 +17,14 @@
             android:id="@+id/download_card_view"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            app:cardCornerRadius="@dimen/genget_card_radius"
+            app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
             app:checkedIcon="@null"
             android:checkable="true"
             android:layout_marginStart="@dimen/genget_gutter"
             android:layout_marginEnd="@dimen/genget_gutter"
-            android:layout_marginTop="@dimen/genget_card_gap_half"
-            android:layout_marginBottom="@dimen/genget_card_gap_half"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="4dp"
             app:strokeWidth="0dp"
             app:cardPreventCornerOverlap="true">
 
@@ -42,7 +43,7 @@
                 <LinearLayout
                     android:layout_width="0dp"
                     android:layout_height="0dp"
-                    android:dividerPadding="5dp"
+                    android:dividerPadding="4dp"
                     android:orientation="vertical"
                     app:layout_constraintBottom_toTopOf="@+id/downloads_info_time"
                     app:layout_constraintEnd_toStartOf="@+id/downloads_download_button_type"
@@ -65,6 +66,7 @@
 
                     <TextView
                         android:id="@+id/downloads_info_bottom"
+                        android:layout_marginTop="4dp"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:ellipsize="end"
@@ -73,7 +75,7 @@
                         android:paddingStart="@dimen/genget_card_inset"
                         android:paddingEnd="@dimen/genget_card_inset"
                         android:scrollbars="none"
-                        android:textColor="@color/white"
+                        android:textColor="@color/genget_media_caption"
                         android:textSize="12sp"
                         android:textAppearance="?attr/textAppearanceLabelMedium" />
 
@@ -106,7 +108,7 @@
                     android:ellipsize="end"
                     android:maxLines="1"
                     android:scrollbars="none"
-                    android:textColor="@color/white"
+                    android:textColor="@color/genget_media_caption"
                     android:textSize="12sp"
                     android:textAppearance="?attr/textAppearanceLabelMedium"
                     app:layout_constraintBottom_toBottomOf="parent"
@@ -116,7 +118,10 @@
 
                 <com.google.android.material.floatingactionbutton.FloatingActionButton
                     android:id="@+id/downloads_download_button_type"
-                    style="@style/Widget.Material3.ExtendedFloatingActionButton.Icon.Secondary"
+                    app:fabSize="mini"
+                    app:tint="?attr/colorOnPrimaryContainer"
+                    app:backgroundTint="?attr/colorPrimaryContainer"
+                    style="@style/Widget.Material3.FloatingActionButton.Primary"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_margin="12dp"

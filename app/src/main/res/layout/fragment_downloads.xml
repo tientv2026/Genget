@@ -31,17 +31,19 @@
             android:id="@+id/sheet_header"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:paddingHorizontal="20dp"
+            android:paddingHorizontal="16dp"
             android:paddingBottom="8dp">
 
             <TextView
                 android:id="@+id/sheet_title"
+                android:ellipsize="end"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginEnd="20dp"
+                android:layout_marginEnd="8dp"
                 android:maxLines="1"
                 android:text="@string/in_queue"
-                android:textSize="20sp"
+                android:textSize="18sp"
                 app:layout_constraintEnd_toStartOf="@+id/sheet_actions"
                 app:layout_constraintHorizontal_bias="0.0"
                 app:layout_constraintStart_toStartOf="parent"
@@ -49,10 +51,12 @@
 
             <TextView
                 android:id="@+id/sheet_subtitle"
+                android:ellipsize="end"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:textAppearance="?attr/textAppearanceBodySmall"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginEnd="20dp"
-                android:fontFamily="sans-serif-light"
+                android:layout_marginEnd="8dp"
                 android:maxLines="1"
                 android:minLines="1"
                 android:textSize="12sp"
@@ -74,17 +78,17 @@
 
                 <Button
                     android:id="@+id/sheet_search"
-                    style="@style/Widget.Material3Expressive.Button.IconButton.Filled"
+                    style="@style/Widget.Material3Expressive.Button.IconButton.Tonal"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginEnd="10dp"
+                    android:layout_marginEnd="8dp"
                     android:outlineProvider="none"
                     app:icon="@drawable/ic_search"
                     android:contentDescription="@string/search" />
 
                 <Button
                     android:id="@+id/sheet_pause_resume"
-                    style="@style/Widget.App.Button.ElevatedButton.Flat"
+                    style="@style/Widget.GenGet.SheetAction"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:autoLink="all"
@@ -100,11 +104,12 @@
 
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/sheet_search_layout"
+            app:startIconTint="?attr/colorPrimary"
             style="@style/Widget.Material3.TextInputLayout.FilledBox"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="20dp"
-            android:layout_marginBottom="5dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="8dp"
             android:hint="@string/search"
             android:visibility="gone"
             app:endIconMode="clear_text"
@@ -142,6 +147,7 @@
 
     <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
         android:id="@+id/empty_queue_fab"
+        style="@style/Widget.GenGet.Download"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|end"

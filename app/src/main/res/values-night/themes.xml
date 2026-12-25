@@ -17,7 +17,7 @@
         <item name="android:windowOptOutEdgeToEdgeEnforcement" tools:targetApi="35">true</item>
     </style>
 
-    <style name="Theme.GenGet" parent="BaseTheme">
+    <style name="Theme.GenGet" parent="GenGetBrand">
         <item name="colorPrimary">@color/genget_dark_primary</item>
         <item name="colorOnPrimary">@color/genget_dark_onPrimary</item>
         <item name="colorPrimaryContainer">@color/genget_dark_primaryContainer</item>

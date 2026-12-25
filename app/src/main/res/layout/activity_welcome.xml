@@ -15,6 +15,7 @@
 
     <LinearLayout
         android:id="@+id/bottom_bar"
+        android:background="?attr/colorSurfaceContainerLow"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="center_vertical"
@@ -31,6 +32,9 @@
 
         <com.google.android.material.progressindicator.LinearProgressIndicator
             android:id="@+id/welcome_progress"
+            app:trackThickness="6dp"
+            app:trackColor="?attr/colorPrimaryContainer"
+            app:indicatorColor="?attr/colorPrimary"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
@@ -40,6 +44,7 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/welcome_next"
+            style="@style/Widget.GenGet.SheetAction"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/welcome_next" />

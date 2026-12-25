@@ -35,14 +35,14 @@
             android:visibility="gone"
             android:focusable="false"
             android:paddingVertical="16dp"
-            android:paddingEnd="20dp"
+            android:paddingEnd="12dp"
             android:paddingStart="0dp"
             android:tintMode="src_in"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             app:srcCompat="@drawable/ic_drag_handle"
-            app:tint="?attr/colorControlNormal"
+            app:tint="?attr/colorOnSurfaceVariant"
             tools:ignore="ContentDescription" />
 
         <androidx.constraintlayout.widget.ConstraintLayout
@@ -68,26 +68,26 @@
                     app:layout_constraintHorizontal_weight="0.3"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="parent"
-                    app:shapeAppearance="@style/ShapeAppearance.Material3.Corner.Medium" />
+                    app:shapeAppearance="@style/ShapeAppearance.GenGet.Thumbnail" />
 
 
                 <TextView
                     android:id="@+id/duration"
+                    android:backgroundTint="@color/genget_media_scrim"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_margin="5dp"
-                    android:background="@color/genget_media_scrim"
+                    android:layout_margin="4dp"
+                    android:background="@drawable/rounded_corner"
                     android:clickable="false"
                     android:ellipsize="end"
                     android:gravity="center"
                     android:maxLength="17"
                     android:maxLines="1"
                     android:minWidth="30dp"
-                    android:paddingHorizontal="5dp"
+                    android:paddingHorizontal="4dp"
                     android:textColor="@color/white"
                     android:textSize="12sp"
                     android:textAppearance="?attr/textAppearanceLabelMedium"
-                    app:cornerRadius="10dp"
                     app:layout_constraintBottom_toBottomOf="@+id/downloads_image_view"
                     app:layout_constraintEnd_toEndOf="@+id/downloads_image_view" />
 
@@ -106,13 +106,14 @@
 
                     <TextView
                         android:id="@+id/title"
+                        android:textColor="?attr/colorOnSurface"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:ellipsize="end"
                         android:maxLines="2"
                         android:paddingHorizontal="8dp"
                         android:scrollbars="none"
-                        android:textSize="15sp"
+                        android:textSize="16sp"
                         android:textAppearance="?attr/textAppearanceTitleMedium"
                         app:layout_constraintEnd_toStartOf="@+id/options"
                         app:layout_constraintStart_toStartOf="parent"
@@ -131,6 +132,7 @@
                         android:gravity="bottom"
                         android:paddingStart="8dp"
                         android:paddingEnd="0dp"
+                        android:paddingTop="4dp"
                         android:scrollbars="none"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintEnd_toEndOf="parent"
@@ -144,6 +146,9 @@
 
                             <TextView
                                 android:id="@+id/download_type"
+                                app:drawableTint="?attr/colorOnPrimaryContainer"
+                                android:textColor="?attr/colorOnPrimaryContainer"
+                                android:backgroundTint="?attr/colorPrimaryContainer"
                                 style="@style/Widget.GenGet.Badge"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"

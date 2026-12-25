@@ -11,55 +11,57 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
+        <com.google.android.material.bottomsheet.BottomSheetDragHandleView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
         <TextView
             android:layout_width="wrap_content"
             android:text="@string/preferred_download_type"
-            android:layout_margin="20dp"
+            android:textAppearance="?attr/textAppearanceTitleLarge"
+            android:textColor="?attr/colorOnSurface"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginBottom="12dp"
             android:layout_height="wrap_content"/>
 
         <TextView
             android:id="@+id/audio"
+            style="@style/Widget.GenGet.MoreRow"
             android:clickable="true"
             android:focusable="true"
             android:background="?attr/selectableItemBackground"
             android:paddingHorizontal="20dp"
-            android:paddingVertical="10dp"
-            android:drawablePadding="30dp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textSize="15sp"
             android:text="@string/audio"
-            app:drawableLeftCompat="@drawable/ic_music" />
+            app:drawableStartCompat="@drawable/ic_music" />
 
 
         <TextView
             android:id="@+id/video"
+            style="@style/Widget.GenGet.MoreRow"
             android:clickable="true"
             android:focusable="true"
             android:background="?attr/selectableItemBackground"
             android:paddingHorizontal="20dp"
-            android:paddingVertical="10dp"
-            android:drawablePadding="30dp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textSize="15sp"
             android:text="@string/video"
-            app:drawableLeftCompat="@drawable/ic_video" />
+            app:drawableStartCompat="@drawable/ic_video" />
 
 
         <TextView
             android:id="@+id/command"
+            android:layout_marginBottom="16dp"
+            style="@style/Widget.GenGet.MoreRow"
             android:clickable="true"
             android:focusable="true"
             android:background="?attr/selectableItemBackground"
             android:paddingHorizontal="20dp"
-            android:paddingVertical="10dp"
-            android:drawablePadding="30dp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textSize="15sp"
             android:text="@string/command"
-            app:drawableLeftCompat="@drawable/ic_terminal" />
+            app:drawableStartCompat="@drawable/ic_terminal" />
 
     </LinearLayout>
 
