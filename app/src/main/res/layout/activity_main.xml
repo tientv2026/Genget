@@ -34,6 +34,10 @@
 
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNavigationView"
+        android:background="?attr/colorSurfaceContainerLow"
+        app:elevation="0dp"
+        app:itemTextAppearanceActive="?attr/textAppearanceLabelMedium"
+        app:itemTextAppearanceInactive="?attr/textAppearanceLabelMedium"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         app:labelVisibilityMode="labeled"

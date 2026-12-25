@@ -2,8 +2,8 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginLeft="10dp"
-    android:layout_marginRight="10dp"
+    android:layout_marginStart="8dp"
+    android:layout_marginEnd="8dp"
     xmlns:android="http://schemas.android.com/apk/res/android">
 
 
@@ -19,16 +19,15 @@
             android:id="@+id/result_card_view"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            app:cardCornerRadius="20dp"
+            app:cardCornerRadius="@dimen/genget_card_radius"
             app:cardElevation="0dp"
             app:cardBackgroundColor="?attr/colorSurfaceContainer"
             app:strokeColor="?attr/colorPrimary"
             app:checkedIconTint="?attr/colorPrimary"
-            app:cardMaxElevation="12dp"
             app:cardPreventCornerOverlap="true"
             android:checkable="true"
             app:strokeWidth="0dp"
-            android:layout_margin="10dp">
+            android:layout_margin="8dp">
 
             <androidx.appcompat.widget.AppCompatImageView
                 android:id="@+id/result_image_view"
@@ -48,6 +47,7 @@
                 android:scaleY="100" />
 
             <androidx.constraintlayout.widget.ConstraintLayout
+                android:background="@color/genget_media_scrim"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent">
 
@@ -67,17 +67,13 @@
                         android:layout_height="wrap_content"
                         android:ellipsize="end"
                         android:maxLines="2"
-                        android:paddingStart="10dp"
-                        android:paddingTop="10dp"
-                        android:paddingEnd="10dp"
+                        android:paddingStart="@dimen/genget_card_inset"
+                        android:paddingTop="@dimen/genget_card_inset"
+                        android:paddingEnd="@dimen/genget_card_inset"
                         android:scrollbars="none"
-                        android:shadowColor="@color/black"
-                        android:shadowDx="1"
-                        android:shadowDy="1"
-                        android:shadowRadius="1"
-                        android:textColor="#FFF"
-                        android:textSize="17sp"
-                        android:textStyle="bold" />
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:textAppearance="?attr/textAppearanceTitleMedium" />
 
                     <TextView
                         android:id="@+id/author"
@@ -86,60 +82,56 @@
                         android:ellipsize="end"
                         android:gravity="bottom"
                         android:maxLines="1"
-                        android:paddingStart="10dp"
-                        android:paddingEnd="10dp"
+                        android:paddingStart="@dimen/genget_card_inset"
+                        android:paddingEnd="@dimen/genget_card_inset"
                         android:scrollbars="none"
-                        android:shadowColor="@color/black"
-                        android:shadowDx="1"
-                        android:shadowDy="1"
-                        android:shadowRadius="1"
-                        android:textColor="#FFF"
+                        android:textColor="@color/white"
                         android:textSize="12sp"
-                        android:textStyle="bold" />
+                        android:textAppearance="?attr/textAppearanceLabelMedium" />
 
                 </LinearLayout>
 
                 <TextView
                     android:id="@+id/duration"
                     android:layout_width="wrap_content"
-                    android:layout_height="0dp"
+                    android:layout_height="wrap_content"
                     android:gravity="bottom"
-                    android:paddingStart="10dp"
-                    android:paddingEnd="10dp"
-                    android:paddingBottom="20dp"
-                    android:shadowColor="@color/black"
-                    android:shadowDx="1"
-                    android:shadowDy="1"
-                    android:shadowRadius="1"
+                    android:paddingStart="@dimen/genget_card_inset"
+                    android:paddingEnd="@dimen/genget_card_inset"
+                    android:paddingBottom="24dp"
                     android:textColor="@color/white"
                     android:textSize="12sp"
-                    android:textStyle="bold"
+                    android:textAppearance="?attr/textAppearanceLabelMedium"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent" />
 
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/download_music"
-                    style="@style/Widget.Material3.ExtendedFloatingActionButton.Icon.Secondary"
-                    android:layout_width="55dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginBottom="12dp"
+                    app:backgroundTint="?attr/colorPrimaryContainer"
+                    app:iconTint="?attr/colorOnPrimaryContainer"
+                    style="?attr/materialIconButtonFilledTonalStyle"
+                    android:layout_width="48dp"
                     app:elevation="0dp"
                     android:elevation="0dp"
                     app:borderWidth="0dp"
                     android:outlineProvider="none"
                     android:contentDescription="@string/audio"
-                    android:layout_height="55dp"
-                    android:layout_marginVertical="10dp"
-                    android:layout_marginHorizontal="5dp"
+                    android:layout_height="48dp"
                     app:icon="@drawable/ic_music"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toStartOf="@+id/download_video" />
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/download_video"
-                    style="@style/Widget.Material3.ExtendedFloatingActionButton.Icon.Secondary"
-                    android:layout_width="55dp"
-                    android:layout_height="55dp"
-                    android:layout_margin="10dp"
+                    app:backgroundTint="?attr/colorTertiaryContainer"
+                    app:iconTint="?attr/colorOnTertiaryContainer"
+                    style="?attr/materialIconButtonFilledTonalStyle"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_margin="12dp"
                     app:elevation="0dp"
                     android:elevation="0dp"
                     android:contentDescription="@string/video"
