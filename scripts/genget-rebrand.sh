@@ -28,4 +28,7 @@ sed -i 's/"YTDLnis-/"GenGet-/g' app/build.gradle
 sed -i 's#repos/deniscerri/ytdlnis/releases#repos/tientv2026/Genget/releases#' \
   app/src/main/java/com/deniscerri/ytdl/util/UpdateUtil.kt
 
+
+# 6. Two-tone title on the home screen
+sed -i "s#>YTDL</span>nis\"#>Gen</span>Get\"#" app/src/main/java/com/deniscerri/ytdl/util/ThemeUtil.kt
 echo "GenGet branding applied. Review with: git diff --stat"
