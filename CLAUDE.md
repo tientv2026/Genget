@@ -4,8 +4,8 @@ Fork of [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) (Android, Ko
 Remotes: `origin` = tientv2026/Genget, `upstream` = deniscerri/ytdlnis. Bảo trì, gộp upstream, phát hành: `docs/genget/MAINTAINING.md`.
 
 ## Trạng thái
-- 2026-12-25: Đã phát hành v1.9.2.1 và v1.9.2.2 trên GitHub Releases (workflow `genget-release.yml`, tag `v*`, ký bằng khoá ở `D:\GenGet\keys\`, chữ ký đã đối chiếu).
-- v1.9.2.3: logo mẫu C "tải video" (play trắng + mũi tên đỏ, `docs/genget/icon.svg`); màn chào nói tải được gì từ đâu, không nhắc yt-dlp (`genget_strings.xml`). Chưa chụp trên máy ảo (máy ảo đang chạy GenTube của phiên khác), đã kiểm trong APK.
-- v1.9.2.2: logo + theme đen–đỏ TienTV, rà toàn bộ tiếng Việt (Codex), gợi ý màn chính trống; sửa lỗi cài mới trên Android 13+ bị tiếng Anh (AppCompat đồng bộ locale lần đầu đè mất) — kiểm 3 lần cài mới ra [vi].
-- Tự cập nhật: đã kiểm API thấy v1.9.2.2 mới hơn, chọn đúng APK theo ABI, cài đè 1.9.2.1 → 1.9.2.2 được. CHƯA bấm thử luồng "có bản mới" trong app (máy ảo đang có người dùng app khác).
-- Bước tiếp: bấm thử luồng cập nhật trong app trên điện thoại thật; kiểm Android < 13; xem các màn sâu (cài đặt, bottom sheet định dạng) ở chế độ tối.
+- 2026-12-27: v1.9.2.4: sửa cài mới lần đầu vẫn hiện tiếng Anh (đặt "vi" khi màn đầu đã hiện; kiểm 3 lần cài mới + đổi English + pm clear trên Android 15, Android 11 đạt); sửa crash bảng tải xuống khi bấm Enter từ bàn phím (lỗi có sẵn ở YTDLnis 1.9.2); thư mục mặc định `Download/GenGet`; link Giới thiệu/Nhật ký thay đổi về repo GenGet; ghi chú phát hành tiếng Việt viết tay (`docs/genget/release-notes/`).
+- Đã bấm thử trọn luồng tự cập nhật trong app 1.9.2.2 → 1.9.2.3 (Android 15): báo bản mới, tải, hỏi quyền cài, cập nhật được. Lần đầu sau khi cấp quyền phải bấm cập nhật lại.
+- Đã tải thật video trên Android 15 (cả thư mục YTDLnis cũ và GenGet mới). Đã xem chế độ tối: Thêm, Cài đặt, bảng tải xuống, định dạng, Tải xuống.
+- Chờ anh quyết: Discord/Telegram trong Giới thiệu vẫn là nhóm của YTDLnis; nút "Mở hướng dẫn" ở màn chào mở ytdlnis.org; biểu tượng ">" của mục "Mẫu lệnh" ở trang Thêm.
+- Bước tiếp: anh cài thử trên điện thoại thật (arm64); khoá ký ở `D:\GenGet\keys\` cần sao lưu.

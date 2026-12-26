@@ -36,12 +36,16 @@ jobs:
           merge-multiple: true
 
       - name: Write notes
+        # Notes are shown to users in the in-app update dialog, so they are
+        # written by hand in docs/genget/release-notes/<tag>.md (Vietnamese,
+        # what changed for the user). Raw commit messages are never shown.
         run: |
-          prev=$(git tag -l 'v*' --sort=-v:refname | grep -vx "$GITHUB_REF_NAME" | head -n1)
-          {
-            echo "## Thay đổi"
-            git log --no-merges --pretty='* %s (%h)' ${prev:+$prev..}HEAD | head -60
-          } > notes.md
+          f="docs/genget/release-notes/$GITHUB_REF_NAME.md"
+          if [ -f "$f" ]; then
+            cp "$f" notes.md
+          else
+            printf '## Có gì mới\n- Sửa lỗi và cải thiện độ ổn định.\n' > notes.md
+          fi
           cat notes.md
 
       - name: Publish release

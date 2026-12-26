@@ -24,10 +24,15 @@ Ví dụ upstream 1.9.2 → GenGet `1.9.2.1`, `1.9.2.2`... Khi gộp upstream l�
 Không dùng lại tag của upstream (`v1.9.2` đã có sẵn trong fork).
 
 ## Phát hành (tự cập nhật trong app)
-1. Tăng `versionBuild`, commit, push `main`.
-2. `git tag v1.9.2.1 && git push origin v1.9.2.1`
+1. Tăng `versionBuild`. Viết ghi chú `docs/genget/release-notes/v<bản>.md` (tiếng Việt, 2–4 dòng: người dùng thấy gì; không nêu commit, thư viện). Ghi chú này hiện trong hộp thoại cập nhật của app. Thiếu file thì workflow ghi "Sửa lỗi và cải thiện độ ổn định". Commit, push `main`.
+2. `git tag v1.9.2.4 && git push origin v1.9.2.4`
 3. Workflow "GenGet release" build, ký APK bằng khoá trong GitHub Secrets (`BASE_64_SIGNING_KEY`, `LOCAL_PROPERTIES`), tạo Release.
 4. App đã cài đọc `https://api.github.com/repos/tientv2026/Genget/releases` và báo có bản mới. Tag có `beta` → bản thử nghiệm (chỉ ai bật kênh beta mới nhận).
+
+## Kiểm thử trên máy ảo
+- Máy ảo riêng của GenGet: `genget35` (Android 15) và `genget30` (Android 11) trong `D:\Android\avd` (`ANDROID_AVD_HOME`). Các máy `gentube*` là của dự án GenTube, đừng dùng.
+- Ngôn ngữ lần đầu: cài mới phải thấy "Chào mừng đến với GenGet" ngay lần mở đầu, không phải sau khi mở lại. Kiểm chữ trên màn hình, đừng chỉ kiểm `cmd locale get-app-locales`.
+- Dán link vào ô tìm kiếm rồi bấm Enter bằng bàn phím: bản gốc YTDLnis 1.9.2 crash ở bảng tải xuống; GenGet sửa bằng `GenGetSafeNestedScrollView` (giữ khi gộp upstream).
 
 ## Khoá ký
 Khoá ở `D:\GenGet\keys\` (ngoài repo). **Mất khoá = người dùng không cập nhật được nữa, phải gỡ cài lại.** Sao lưu cả thư mục này vào nơi an toàn (USB/ổ mã hoá), không đưa lên git.

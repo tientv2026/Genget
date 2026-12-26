@@ -10,7 +10,7 @@
     <string name="home">Trang chủ</string>
     <string name="directories">Thư mục</string>
     <string name="video_directory">Thư mục video</string>
-    <string name="updating">Đang cập nhật</string>
+    <string name="updating">Cập nhật</string>
     <string name="ytdl_update_hint">Mẹo khi tải bản cập nhật</string>
     <string name="source_code">Mã nguồn</string>
     <string name="search_hint">Tìm kiếm hoặc nhập URL</string>
@@ -189,7 +189,7 @@
     <string name="restrict_filenames_summary">Chỉ dùng ký tự ASCII trong tên tệp, tránh dấu \"&amp;\" và khoảng trắng</string>
     <string name="add_template_first">Bạn cần tạo ít nhất một mẫu lệnh.</string>
     <string name="freespace">Dung lượng trống</string>
-    <string name="help_translate_summary">Dịch GenGet sang ngôn ngữ của bạn trên Weblate</string>
+    <string name="help_translate_summary">Góp sức dịch ứng dụng này sang ngôn ngữ của bạn trên Weblate</string>
     <string name="restart">Khởi động lại</string>
     <string name="metered_network_download_start_info">GenGet sẽ bắt đầu tải xuống khi thiết bị kết nối với mạng không tính phí theo dung lượng.</string>
     <string name="invert_selected">Đảo ngược lựa chọn</string>
@@ -530,7 +530,7 @@
     <string name="search_results">Kết quả tìm kiếm</string>
     <string name="reorder_queue">Sắp xếp lại hàng chờ</string>
     <string name="translators">Người dịch</string>
-    <string name="translators_summary">Những người đã góp sức dịch GenGet trên Weblate</string>
+    <string name="translators_summary">Những người đã góp sức dịch ứng dụng này trên Weblate</string>
     <string name="translators_unavailable">Phiên bản này không có danh sách người dịch. Bạn vẫn có thể xem tất cả người đóng góp trên Weblate.</string>
     <string name="toggle_all">Bật/tắt tất cả</string>
     <string name="merge_cuts">Ghép các đoạn cắt thành một tệp</string>

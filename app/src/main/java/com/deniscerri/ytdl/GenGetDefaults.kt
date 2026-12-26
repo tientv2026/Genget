@@ -21,7 +21,10 @@ private const val GENGET_DEFAULT_LANGUAGE = "vi"
  * Android 13+: AppCompat (autoStoreLocales) copies its own stored locales
  * (empty on a fresh install) into the framework the first time an
  * AppCompatActivity is created, wiping anything set from Application.onCreate.
- * So we wait until the first activity has finished onCreate, then set it.
+ * Setting it right after the first onCreate (1.9.2.2/1.9.2.3) stored "vi" but
+ * the running process never received the new configuration, so the first
+ * screen stayed English until a restart. Setting it once the first activity is
+ * on screen makes the framework apply it and relaunch that activity at once.
  */
 fun applyGenGetDefaultLocale(app: Application, prefs: SharedPreferences) {
     if (prefs.getBoolean(GENGET_LOCALE_APPLIED, false)) return
@@ -33,13 +36,14 @@ fun applyGenGetDefaultLocale(app: Application, prefs: SharedPreferences) {
     }
 
     app.registerActivityLifecycleCallbacks(object : Application.ActivityLifecycleCallbacks {
-        override fun onActivityPostCreated(activity: Activity, savedInstanceState: Bundle?) {
+        override fun onActivityResumed(activity: Activity) {
             app.unregisterActivityLifecycleCallbacks(this)
-            setVietnameseIfUnset(prefs)
+            activity.window.decorView.post {
+                setVietnameseIfUnset(prefs)
+            }
         }
         override fun onActivityCreated(activity: Activity, savedInstanceState: Bundle?) {}
         override fun onActivityStarted(activity: Activity) {}
-        override fun onActivityResumed(activity: Activity) {}
         override fun onActivityPaused(activity: Activity) {}
         override fun onActivityStopped(activity: Activity) {}
         override fun onActivitySaveInstanceState(activity: Activity, outState: Bundle) {}
@@ -54,3 +58,4 @@ private fun setVietnameseIfUnset(prefs: SharedPreferences) {
     }
     prefs.edit { putBoolean(GENGET_LOCALE_APPLIED, true) }
 }
+

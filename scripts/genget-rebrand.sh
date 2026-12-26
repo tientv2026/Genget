@@ -31,4 +31,14 @@ sed -i 's#repos/deniscerri/ytdlnis/releases#repos/tientv2026/Genget/releases#' \
 
 # 6. Two-tone title on the home screen
 sed -i "s#>YTDL</span>nis\"#>Gen</span>Get\"#" app/src/main/java/com/deniscerri/ytdl/util/ThemeUtil.kt
+# 7. About / changelog links: GenGet's own repo (source, licence, policy, releases)
+sed -i -e 's#https://github.com/deniscerri/ytdlnis/blob/main/#https://github.com/tientv2026/Genget/blob/main/#g' \
+  -e 's#"https://github.com/deniscerri/ytdlnis"#"https://github.com/tientv2026/Genget"#g' \
+  -e 's#YTDLnis - Privacy Policy#GenGet - Privacy Policy#' app/src/main/res/xml/root_preferences.xml
+sed -i 's#https://github.com/deniscerri/ytdlnis/releases#https://github.com/tientv2026/Genget/releases#' \
+  app/src/main/res/xml/app_update_preferences.xml
+
+# 8. Default download folder: Download/GenGet instead of Download/YTDLnis
+sed -i 's#File.separator + "YTDLnis"#File.separator + "GenGet"#' app/src/main/java/com/deniscerri/ytdl/util/FileUtil.kt
+
 echo "GenGet branding applied. Review with: git diff --stat"
