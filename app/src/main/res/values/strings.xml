@@ -779,4 +779,7 @@
     <string name="metadata_enable_tag">Write this tag</string>
     <string name="use_downloaded_package">Use downloaded version</string>
     <string name="use_downloaded_package_summary">By default the newer of the bundled and downloaded versions is used</string>
+    <string name="genget_website">TienTV website</string>
+    <string name="genget_donate">Support</string>
+    <string name="genget_donate_summary">Buy Tiên an espresso.</string>
 </resources>

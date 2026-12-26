@@ -775,4 +775,7 @@
     <string name="metadata_enable_tag">Ghi thẻ này</string>
     <string name="use_downloaded_package">Dùng bản đã tải xuống</string>
     <string name="use_downloaded_package_summary">Nếu có cả bản tích hợp và bản đã tải xuống, GenGet mặc định dùng bản mới hơn.</string>
+    <string name="genget_website">Trang web TienTV</string>
+    <string name="genget_donate">Ủng hộ</string>
+    <string name="genget_donate_summary">Mời Tiên một ly espresso.</string>
 </resources>

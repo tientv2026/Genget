@@ -64,23 +64,23 @@
             app:key="package_name"
             app:title="@string/package_name" />
         <Preference
-            app:icon="@drawable/ic_discord"
-            app:key="discord"
-            app:summary="https://discord.gg/WW3KYWxAPm"
-            app:title="Discord">
+            app:icon="@drawable/ic_genget_donate"
+            app:key="genget_donate"
+            app:summary="@string/genget_donate_summary"
+            app:title="@string/genget_donate">
             <intent
                 android:action="android.intent.action.VIEW"
-                android:data="https://discord.gg/WW3KYWxAPm" />
+                android:data="https://tientv.com/ung-ho" />
         </Preference>
 
         <Preference
-            app:icon="@drawable/ic_telegram"
-            app:key="telegram"
-            app:summary="https://t.me/ytdlnis"
-            app:title="Telegram">
+            app:icon="@drawable/ic_language"
+            app:key="genget_website"
+            app:summary="tientv.com"
+            app:title="@string/genget_website">
             <intent
                 android:action="android.intent.action.VIEW"
-                android:data="https://t.me/ytdlnis" />
+                android:data="https://tientv.com" />
         </Preference>
 
         <Preference
