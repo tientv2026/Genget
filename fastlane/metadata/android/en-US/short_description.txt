@@ -1,1 +1,1 @@
-Android Video/Audio Downloader app using yt-dlp
+Download videos and music from YouTube, TikTok, Facebook and 1,000+ other sites

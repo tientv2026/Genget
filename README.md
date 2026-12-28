@@ -1,213 +1,148 @@
 <h1 align="center">
-	<img src="fastlane/metadata/android/en-US/images/icon.png" width="25%" /> <br>
-	YTDLnis
+  <img src="docs/genget/icon.svg" width="96" alt="Logo GenGet" />
+  <br>
+  GenGet
 </h1>
 
-<div align="center">
-	English
-	&nbsp;&nbsp;| &nbsp;&nbsp;
-	<a href="https://github.com/deniscerri/ytdlnis/blob/main/docs/README-sq.md">Shqip</a>
-	&nbsp;&nbsp;| &nbsp;&nbsp;
-	<a href="https://github.com/deniscerri/ytdlnis/blob/main/docs/README-az.md">Azərbaycanca</a>
-	&nbsp;&nbsp;| &nbsp;&nbsp;
-	<a href="https://github.com/deniscerri/ytdlnis/blob/main/docs/README-tr.md">Türkçe</a>
-	&nbsp;&nbsp;| &nbsp;&nbsp;
-	<a href="https://github.com/deniscerri/ytdlnis/blob/main/docs/README-id.md">Indonesia</a>
-	&nbsp;&nbsp;| &nbsp;&nbsp;
-	<a href="https://github.com/deniscerri/ytdlnis/blob/main/docs/README-pt.md">Português</a>
-	&nbsp;&nbsp;| &nbsp;&nbsp;
-	<a href="https://github.com/deniscerri/ytdlnis/blob/main/docs/README-es.md">Español</a>
-	&nbsp;&nbsp;| &nbsp;&nbsp;
-	<a href="https://github.com/deniscerri/ytdlnis/blob/main/docs/README-ja.md">Japanese</a>
-	&nbsp;&nbsp;| &nbsp;&nbsp;
-	<a href="https://github.com/deniscerri/ytdlnis/blob/main/docs/README-zh_CN.md">简体中文</a>
-	&nbsp;&nbsp;| &nbsp;&nbsp;
-	<a href="https://github.com/deniscerri/ytdlnis/blob/main/docs/README-ro.md">Română</a>
-	&nbsp;&nbsp;| &nbsp;&nbsp;
-	<a href="https://github.com/deniscerri/ytdlnis/blob/main/docs/README-ar.md">العربية</a>
-	&nbsp;&nbsp;| &nbsp;&nbsp;
-	<a href="https://github.com/deniscerri/ytdlnis/blob/main/docs/README-ru.md">Русский</a>
-</div>
+<p align="center">
+  Tải video và nhạc từ YouTube, TikTok, Facebook và hơn 1.000 trang web khác về điện thoại Android.
+  <br>
+  Miễn phí, không quảng cáo, mã nguồn mở và có sẵn tiếng Việt.
+</p>
 
-<h3 align="center">
-	YTDLnis is a free and open source video/audio downloader using yt-dlp for Android 7.0 and above.
-</h3>
-<h4 align="center">
-	Created by Denis Çerri
-</h4>
+<p align="center">
+  <strong><a href="https://github.com/tientv2026/Genget/releases/latest">Tải GenGet cho Android</a></strong>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <strong><a href="https://tientv.com/phan-mem/genget">Hướng dẫn sử dụng</a></strong>
+</p>
 
-<div align="center">
+## Hình ảnh ứng dụng
 
-[![GitHub Releases](https://custom-icon-badges.herokuapp.com/badge/Download-blue?style=for-the-badge&logo=download&logoColor=white)](https://github.com/deniscerri/ytdlnis/releases/latest)
-[![F-Droid](https://custom-icon-badges.herokuapp.com/badge/FDroid-violet?style=for-the-badge&logo=download&logoColor=white)](https://f-droid.org/en/packages/com.deniscerri.ytdl)
-[![IzzyOnDroid repository](https://custom-icon-badges.herokuapp.com/badge/IzzyOnDroid%20Repo-red?style=for-the-badge&logo=download&logoColor=white)](https://apt.izzysoft.de/packages/com.deniscerri.ytdl)
-[![Uptodown](https://custom-icon-badges.herokuapp.com/badge/UpToDown-green?style=for-the-badge&logo=download&logoColor=white)](https://ytdlnis.en.uptodown.com/android/download)
+| Trang chủ | Tải video | Tải nhạc |
+|:---:|:---:|:---:|
+| ![Trang chủ](docs/screenshots/trang-chu.png) | ![Bảng tải video](docs/screenshots/bang-tai-video.png) | ![Bảng tải âm thanh](docs/screenshots/bang-tai-am-thanh.png) |
+| **Chọn chất lượng** | **Đang tải** | **Đã tải** |
+| ![Chọn chất lượng và định dạng](docs/screenshots/chon-chat-luong.png) | ![Hàng chờ đang tải](docs/screenshots/dang-tai.png) | ![Các tệp đã tải](docs/screenshots/da-tai.png) |
+| **Màn hình chào** | **Cài đặt** | **Giao diện sáng** |
+| ![Màn hình chào](docs/screenshots/man-chao.png) | ![Cài đặt](docs/screenshots/cai-dat.png) | ![Trang Tải xuống ở chế độ sáng](docs/screenshots/giao-dien-sang.png) |
 
-![CI](https://github.com/deniscerri/ytdlnis/actions/workflows/android.yml/badge.svg?branch=main&event=pull)
-[![Preview release](https://img.shields.io/github/release/deniscerri/ytdlnis.svg?maxAge=3600&include_prereleases&label=preview)](https://github.com/deniscerri/ytdlnis/releases) 
-[![Downloads](https://img.shields.io/github/downloads/deniscerri/ytdlnis/total?style=flat-square)](https://github.com/deniscerri/ytdlnis/releases) 
-[![Translation status](https://hosted.weblate.org/widgets/ytdlnis/-/svg-badge.svg)](https://hosted.weblate.org/engage/ytdlnis/?utm_source=widget) 
-[![community](https://img.shields.io/badge/Discord-YTDLnis-blueviolet?style=flat-square&logo=discord)](https://discord.gg/WW3KYWxAPm) 
-[![community](https://img.shields.io/badge/Telegram-YTDLnis-blue?style=flat-square&logo=telegram)](https://t.me/ytdlnis)
-[![community](https://img.shields.io/badge/Telegram-Updates-red?style=flat-square&logo=telegram)](https://t.me/ytdlnis_updates)
-[![website](https://img.shields.io/badge/Website-orange?style=flat-square&logo=youtube)](https://ytdlnis.org)
-![GitHub Sponsor](https://img.shields.io/github/sponsors/deniscerri?label=Sponsor&logo=GitHub)
+## GenGet làm được gì?
 
-### Only the links above are the only trusted sources of YTDLnis. Everything else is not related to me.
+### Tải video và nhạc
 
-</div>
+- Đang xem video trên YouTube, TikTok hay Facebook, bạn bấm **Chia sẻ → GenGet**. Bảng tải hiện ra ngay, bạn không cần mở GenGet trước.
+- Nếu đã sao chép link, bạn dán vào ô **Tìm kiếm hoặc nhập URL** ở Trang chủ. Bạn cũng có thể nhập từ khoá để tìm video ngay trong ứng dụng.
+- Muốn lưu cả hình lẫn tiếng, bạn chọn thẻ **Video**. Nếu chỉ muốn nghe nhạc, nghe truyện hay podcast, bạn chọn **Âm thanh**.
+- Tải cả danh sách phát (playlist) một lần. Bạn có thể chỉnh riêng từng video hoặc áp dụng cùng một lựa chọn cho cả danh sách.
 
-## 💡 Features
+### Tuỳ chỉnh trước khi tải
 
-### ⬇️ Downloading
-- Download audio, video or run custom yt-dlp commands on [1000+ websites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md)
-- Share a link to the app and download straight from the bottom card, no need to open the app
-- Quick download mode to start instantly without waiting for data to load, plus an optional share menu entry that downloads right away
-- Playlists and bulk downloads: edit every item separately or bulk edit type, format, path and filename template for all of them, sort by author, duration, title or date
-- Feed a `.txt` file of links, playlists or search queries and the app processes them all
-- Queue, schedule by date and time, and run multiple downloads at the same time, then search through what's queued
-- Pause / resume, re-download failed or cancelled items with swipe gestures
-- Observe sources: watch playlists and channels and automatically download new uploads, with optional sync
-- Duplicate checking, failed data fetches are saved so you can retry them later
-- Uploads to cloud providers (e.g. Nextcloud) when your download path is an external storage provider
-- Android 16 live notifications for every running download
-- Recently used download folders are remembered for quick access
+- Chọn chất lượng, định dạng và xem trước dung lượng để biết tệp sẽ chiếm bao nhiêu bộ nhớ.
+- Đổi tên tệp và chọn thư mục lưu ngay trên bảng **Tải xuống**.
+- Tải kèm phụ đề, ảnh thu nhỏ và lưu thông tin các chương trong video.
+- Cắt lấy đoạn bạn muốn giữ, chẳng hạn một bài hát trong cả buổi biểu diễn.
+- Dùng **SponsorBlock** để bỏ qua những đoạn quảng cáo của nhà tài trợ đã được đánh dấu trong video.
 
-### ✂️ Editing your files
-- Cut videos by timestamps or chapters with unlimited cuts, and optionally merge the cuts into one file
-- Crop videos right from the download card
-- Split items into separate files by chapters
-- Remove or mark SponsorBlock segments as chapters
-- Embed subtitles, metadata, chapters and thumbnails
-- Full metadata editor for audio and video: title, artist, album, album artist, track, disc, genre, composer and more, with autofill or the option to leave any tag out
-- Replace clickbait YouTube titles with community titles from [DeArrow](https://dearrow.ajay.app)
-- Burn subtitles into the video
-- Search lyrics from lrc.red, YouTube Music, KuGou, LRCLIB, Musixmatch and NetEase as plain, line-by-line or word-by-word synced, preview and adjust their timing, then embed them or save them as `.lrc`
-- Compatible mode to re-encode into widely supported formats
-- Filename templates with live preview, or simple subfolders by playlist, website or download type
+### Quản lý tải xuống
 
-### 🧑‍💻 For power users
-- Full terminal with bash, where yt-dlp, Python, pip, FFmpeg and the other bundled tools are ready to use
-- Command templates with syntax highlighting that you can back up and share. `--exec` commands can call the bundled tools (ffmpeg, python...) by name
-- Cookies support: log in through the built-in browser and download private or premium content
-- Generate YouTube PO tokens automatically with the built-in BGUtils or NewPipe WebView providers
-- Choose NewPipe or yt-dlp as the data fetching extractor
-- Python with curl-cffi bundled, plus JS runtimes (QuickJS, Deno, NodeJS) for website challenges
-- Custom yt-dlp sources and automatic yt-dlp updates
-- Stable, beta and nightly app update channels, with optional background checks for app, package and yt-dlp updates
-- Install app and package updates with the system installer, Shizuku or an installer app of your choice
-- Intents for automation with apps like Tasker
+- Tải nhiều video cùng lúc. Trong **Hàng chờ**, bạn có thể tạm dừng, tiếp tục hoặc tải lại những mục gặp lỗi.
+- Bấm biểu tượng đồng hồ cạnh nút **Tải xuống** để hẹn giờ tải.
+- Dùng **Theo dõi nguồn** để GenGet tự tải video mới từ kênh hoặc danh sách phát bạn quan tâm.
+- Xem lại các video và bài nhạc đã tải trong trang **Tải xuống**.
+- Sao lưu cài đặt để dùng lại khi đổi máy hoặc cài lại ứng dụng. Ngay trên màn hình chào, bạn có thể chọn **Khôi phục từ bản sao lưu**.
 
-### 🎨 App
-- Material 3 Expressive design with Material You theming and a customizable bottom navigation
-- Incognito mode so no history or logs are saved
-- Download logs, search history and a detailed download history with different card layouts
-- Drag to select multiple items in lists
-- Open results in an external video player
-- Backup and restore almost everything, right from the welcome screen too, where you can also pick the app language
-- Files manager to clear caches and leftovers
+GenGet mặc định dùng tiếng Việt. Bạn có thể chuyển giữa giao diện sáng và tối trong **Cài đặt → Chung → Chủ đề**.
 
-## 🧩 Plugin Support
+## Tải và cài đặt
 
-YTDLnis orchestrates plugins so users can freely upgrade and downgrade components such as:
-- Python
-- JS Runtimes (NodeJS, Deno)
-- FFmpeg
-- Aria2c
+GenGet chạy trên điện thoại và máy tính bảng từ **Android 7.0 trở lên**.
 
-By default the app uses the newer of the bundled and downloaded version of each package.
-You can install ytdlnis packages from this repository [ytdlnis-packages](https://github.com/deniscerri/ytdlnis-packages/) or through the updating section in the application.
-<br>For more information refer to the repo's README.
+### Nên tải tệp nào?
 
-## 📲 Screenshots
+Mở [trang tải GenGet mới nhất](https://github.com/tientv2026/Genget/releases/latest), kéo xuống mục **Assets** để xem các tệp cài đặt.
 
-<div>
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/01.png" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/02.png" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/03.png" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/04.png" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/05.png" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/06.png" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/07.png" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/08.png" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/09.png" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/10.png" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/11.png" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/12.png" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/13.png" width="90%" />
-</div>
+Nếu dùng điện thoại đời mới, bạn cứ chọn bản **arm64-v8a**. Nếu không rõ máy mình dùng bản nào, hãy chọn **universal**.
 
-## 💬 Contact
+| Chữ trong tên tệp APK | Dành cho |
+|---|---|
+| **`arm64-v8a`** | Hầu hết điện thoại đời mới, khoảng 70 MB |
+| `armeabi-v7a` | Điện thoại đời cũ dùng chip 32-bit |
+| `universal` | Dùng được cho mọi máy, khoảng 210 MB |
+| `x86` / `x86_64` | Máy ảo Android hoặc máy tính bảng dùng chip Intel |
 
-Join our [Discord](https://discord.gg/WW3KYWxAPm) or [Telegram channel](https://t.me/ytdlnis) for announcements, discussion and releases.
+Ví dụ, nếu chọn bản `arm64-v8a`, bạn tìm tệp có tên dạng `GenGet-1.9.2.5-arm64-v8a-release-github.apk`.
 
-## 😇 Contributing
+### Cách cài đặt
 
-Please read the [contributing](CONTRIBUTING.MD) section if you would like to contribute.
+1. Bấm vào tên tệp APK để tải về điện thoại.
+2. Tải xong, mở tệp vừa tải.
+3. Nếu Android yêu cầu quyền cài đặt, bấm **Cài đặt**, bật **Cho phép từ nguồn này** rồi quay lại.
+4. Bấm **Cài đặt** và chờ máy cài xong.
+5. Bấm **Mở** để bắt đầu sử dụng GenGet.
 
-## 📝 Help translate on Weblate
-<a href="https://hosted.weblate.org/engage/ytdlnis/">
-<img src="https://hosted.weblate.org/widgets/ytdlnis/-/strings/open-graph.png" alt="Translation status" />
-</a>
+Android thường hỏi quyền khi bạn cài ứng dụng từ ngoài CH Play. Đây là bước xác nhận thông thường. Bạn nên tải đúng tệp APK từ trang GitHub của GenGet ở trên.
 
+[Xem hướng dẫn chi tiết trên TienTV](https://tientv.com/phan-mem/genget)
 
-<a href="https://hosted.weblate.org/engage/ytdlnis/">
-<img src="https://hosted.weblate.org/widgets/ytdlnis/-/multi-auto.svg" alt="Translation status" />
-</a>
+## Cập nhật GenGet
 
-## 🔑 Connect with third-party apps using the package name
+Mỗi lần bạn mở ứng dụng, GenGet sẽ kiểm tra phiên bản mới trên GitHub. Nếu có bản mới, biểu tượng chuông **Cập nhật** sẽ hiện ở góc trên bên phải Trang chủ.
 
-The app's package name is "com.deniscerri.ytdl".
+1. Bấm biểu tượng chuông, rồi bấm dòng **Phiên bản … đã sẵn sàng để tải xuống** để xem những thay đổi bằng tiếng Việt.
+2. Bấm **Cập nhật**. GenGet sẽ tự tải đúng tệp cài đặt cho máy của bạn.
+3. Khi Android hỏi bạn có muốn cập nhật ứng dụng này không, bấm **Cập nhật** (hoặc **Update**).
 
-## 🔍 Verify application signature
+Lần đầu cập nhật, Android có thể yêu cầu bạn cho phép GenGet cài ứng dụng từ nguồn này. Sau khi cấp quyền, bạn có thể cần bấm **Cập nhật** thêm một lần.
 
-The app should contain the signature below. The github workflow action uses it, and the releases are based on it to make it a reproducible build.
-If the signature is different, your third party distributor has modified the application. Please use the app with the original signature.
-```
-Signer #1 certificate DN: CN=Denis Cerri, OU=Personal, O=Personal, L=Albania, ST=Albania, C=AL
-Signer #1 certificate SHA-256 digest: 263645cb5272eb290759fe1f59149ae24df6ce171e9f6666eead981d3fc64c95
-Signer #1 certificate SHA-1 digest: 2fec9c2fcef68d29a60857e185c795fec5f56fb6
-Signer #1 certificate MD5 digest: 429d0c6315d2f99650f66cc44cf5a794
-```
+**Bạn không cần gỡ bản cũ.** Các phiên bản GenGet đều được ký bằng cùng một khoá nên bạn có thể cài đè và giữ nguyên dữ liệu.
 
+Khi có mạng, GenGet cũng tự kiểm tra trong nền khoảng mỗi ngày một lần và gửi thông báo nếu có bản mới.
 
-## 🤖 Connect with third-party apps using intents
+## Hỏi đáp
 
-You can use intents to push commands to the app to run downloads without user interaction.
-Accepted variables:
+### GenGet có trên CH Play không?
 
-<b>TYPE</b> -> it can be: audio,video,command <br/>
-<b>BACKGROUND</b> -> it can be: true,false. If its true the app won't show the download card no matter what and run the download in the background <br/>
+Không. Google Play không nhận ứng dụng tải video từ YouTube. Bạn có thể [tải tệp APK trên GitHub](https://github.com/tientv2026/Genget/releases/latest) và cài trực tiếp vào điện thoại.
 
-### An example of downloading an audio item in the background with Tasker
-1. Create Send Intent task
-2. Action: android.intent.action.SEND
-3. Cat: Default
-4. Mime Type: text/*
-5. Extra: android.intent.extra.TEXT:url (instead of "url" write the URL of the video you want to download)
-6. Extra: TYPE:audio
-7. Extra: BACKGROUND:true
+### Video và nhạc tải về nằm ở đâu?
 
-## 📄 License
+Mở GenGet, vào **Tải xuống** để xem tất cả các tệp đã tải.
 
-[GNU GPL v3.0](https://github.com/deniscerri/ytdlnis/blob/main/LICENSE)
+Nếu bạn chưa đổi thư mục lưu, hãy mở trình quản lý tệp trên điện thoại và tìm trong các thư mục sau.
 
-Except for the source code licensed under the GPLv3 license, all other parties are prohibited from using the "YTDLnis" name as a downloader app, and the same is true for its derivatives. Derivatives include but are not limited to forks and unofficial builds.
+- Video nằm trong `Download/GenGet/Video`
+- Nhạc nằm trong `Download/GenGet/Audio`
 
-## 😁 Donate
+### Tải video bị lỗi thì làm sao?
 
+Bạn hãy cập nhật GenGet lên phiên bản mới nhất, vào **Hàng chờ → Gặp lỗi**, bấm vào mục bị lỗi rồi chọn **Tải lại**.
 
-[<img src="https://raw.githubusercontent.com/WSTxda/WSTxda/main/images/BMC.svg"
-alt='Donate with BMC'
-height="80">](https://www.buymeacoffee.com/deniscerri)
+Nếu vẫn gặp lỗi, bạn [gửi báo lỗi tại đây](https://github.com/tientv2026/Genget/issues) kèm link video để mình kiểm tra.
 
-## 🙏 Thanks
+### Dùng GenGet có mất phí không?
 
-- [decipher3114](https://github.com/decipher3114) for the app's icon
-- [dvd](https://github.com/yausername/dvd) for being an example youtubedl-android implementation
-- [seal](https://github.com/JunkFood02/Seal) for certain design elements and features I wanted to have in this app when I started developing it
-- [youtubedl-android](https://github.com/yausername/youtubedl-android) for porting yt-dlp to Android
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) and its contributors for making this tool possible. Without it this app wouldn't exist
+Không. GenGet miễn phí, không có quảng cáo và bạn có thể xem mã nguồn ngay tại đây trên GitHub.
 
+### Tôi có thể tải và đăng lại video của người khác không?
 
-and to a lot of other people, such as contributors.
+Bạn chỉ nên tải những video mình có quyền sử dụng. Nếu muốn đăng lại hoặc dùng trong sản phẩm của mình, bạn cần được chủ sở hữu cho phép hoặc làm theo giấy phép của nội dung đó.
+
+## Ủng hộ và liên hệ
+
+Nếu GenGet giúp ích cho bạn, bạn có thể [ủng hộ mình](https://tientv.com/ung-ho) để mình có thêm thời gian phát triển và duy trì ứng dụng.
+
+- [Báo lỗi hoặc góp ý tính năng](https://github.com/tientv2026/Genget/issues)
+- [Hướng dẫn sử dụng GenGet](https://tientv.com/phan-mem/genget)
+- [Trang web TienTV](https://tientv.com)
+
+## Ghi công và giấy phép
+
+GenGet được Tiên (TienTV) phát triển từ [YTDLnis](https://github.com/deniscerri/ytdlnis) của Denis Çerri và giữ nguyên giấy phép [GNU GPL-3.0](LICENSE).
+
+Cảm ơn Denis Çerri và tất cả những người đã đóng góp cho dự án gốc, chia sẻ mã nguồn để mình có thể tiếp tục phát triển GenGet.
+
+### Kiểm tra chữ ký
+
+Nếu muốn kiểm tra tệp APK, bạn có thể đối chiếu mã SHA-256 của chứng chỉ ký với mã bên dưới.
+
+`8b:d9:6c:7d:ff:5c:bd:1b:68:cc:63:65:1d:03:f8:08:39:e7:b8:e9:7b:e7:63:3f:a2:cd:b8:7d:31:df:18:b8`

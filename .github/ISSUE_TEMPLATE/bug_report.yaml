@@ -1,107 +1,79 @@
-name: Bug report
-description: Create a report to help us address app bugs in YTDLnis
-title: "[Bug] "
+name: Báo lỗi
+description: Báo lỗi khi tải video, tải nhạc hoặc sử dụng GenGet.
+title: "[Lỗi] "
 labels: ["bug"]
+
 body:
   - type: markdown
     attributes:
       value: |
-        ### ⚠️ Before Submitting a Bug Report
+        Cảm ơn bạn đã dành thời gian báo lỗi.
 
-        Please read carefully to ensure your issue belongs here:
+        Trước khi gửi, bạn hãy cập nhật GenGet lên [phiên bản mới nhất](https://github.com/tientv2026/Genget/releases/latest) và thử lại.
 
-        * **Download / Extraction Errors (HTTP 403, "Sign in to confirm", Unsupported URL)**: These are almost always issues with **yt-dlp**, NOT YTDLnis. Update `yt-dlp` in **Settings -> Updating** first. If the error persists after updating, try updating the yt-dlp source in Updating settings aswell and lastly if that fails, check or report it on the [yt-dlp issue tracker](https://github.com/yt-dlp/yt-dlp/issues).
-        
-        * **App Bugs (Report Here)**: App crashes, UI freezes, settings failing to save, background service issues, storage/file errors, layout bugs or app failing to properly implement yt-dlp commands.
+        Nếu vẫn gặp lỗi, bạn điền thông tin bên dưới để mình có thể kiểm tra.
 
-  - type: checkboxes
-    id: prerequisites
+  - type: input
+    id: version
     attributes:
-      label: Self-Check & Prerequisites
-      options:
-        - label: I have updated **yt-dlp** (and other runtimes) to the latest version in YTDLnis settings and re-tested.
-          required: true
-        - label: I have switched yt-dlp source and re-tested.
-          required: true
-        - label: I have verified this is an **app bug** (e.g. crash, UI issue, setting bug) and NOT an upstream `yt-dlp` download failure.
-          required: true
-        - label: I have tested on the release of YTDLnis.
-          required: true
-        - label: This issue is not duplicated in any existing open or closed issues.
-          required: true
-        - label: I have tested on the latest github actions build of YTDLnis.
-          required: false
+      label: Bạn đang dùng GenGet phiên bản nào?
+      description: Mở GenGet, vào Cài đặt → Cập nhật, xem dòng Ứng dụng.
+      placeholder: "Ví dụ: 1.9.2.5"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Bạn dùng điện thoại gì và Android phiên bản nào?
+      description: Bạn có thể xem trong phần Cài đặt → Giới thiệu điện thoại trên máy.
+      placeholder: "Tên điện thoại và phiên bản Android"
+    validations:
+      required: true
+
+  - type: input
+    id: video_url
+    attributes:
+      label: Link video gặp lỗi
+      description: Nếu lỗi xảy ra khi tải video hoặc nhạc, bạn dán link vào đây để mình thử tải.
+      placeholder: "https://..."
+    validations:
+      required: false
 
   - type: textarea
     id: description
     attributes:
-      label: Describe the Bug
-      description: A clear and concise description of what the bug is.
+      label: Bạn gặp lỗi gì?
+      description: Bạn đang làm gì thì gặp lỗi? Nếu có thông báo lỗi, bạn ghi lại nội dung hoặc gửi kèm ảnh chụp màn hình.
       placeholder: |
-        Example: App crashes on startup every time after changing X setting.
+        Ví dụ: Mình tải video YouTube thì được, nhưng khi chọn tải âm thanh của cùng video đó, ứng dụng báo lỗi.
     validations:
       required: true
 
   - type: textarea
     id: reproduce
     attributes:
-      label: Steps to Reproduce
-      description: Steps to reproduce the unexpected behavior.
+      label: Làm thế nào để gặp lại lỗi này?
+      description: Bạn kể lần lượt các bước đã làm để mình thử lại trên máy khác.
       placeholder: |
-        Example:
-        1. Go to 'Settings' -> 'Folders'
-        2. Toggle 'X setting'
-        3. Restart the app
-        4. Crash occurs
-    validations:
-      required: true
-
-  - type: textarea
-    id: expected
-    attributes:
-      label: Expected Behavior
-      description: A clear description of what you expected to happen.
-      placeholder: |
-        App starts normally without crashing.
-    validations:
-      required: false
-
-  - type: textarea
-    id: environment
-    attributes:
-      label: Environment & Versions
-      description: Provide exact version details to help diagnose the issue.
-      placeholder: |
-        - YTDLnis Version: (e.g., 1.7.5 / Nightly build date)
-        - yt-dlp Version: (e.g., 2026.XX.XX)
-        - Android Version: (e.g., Android 14 / MIUI 14)
-        - Device Model: (e.g., Google Pixel 8)
+        1. Mở video trên YouTube.
+        2. Bấm Chia sẻ → GenGet.
+        3. Chọn thẻ Âm thanh.
+        4. Bấm Tải xuống thì gặp lỗi.
     validations:
       required: true
 
   - type: textarea
     id: logs
     attributes:
-      label: Crash Logs / Verbose Output
-      description: Paste any crash logs, stack traces, or app logs here.
-      placeholder: |
-        Paste log output here...
-      render: shell
-    validations:
-      required: false
+      label: Nhật ký lỗi
+      description: |
+        Nếu tải video hoặc nhạc bị lỗi, bạn mở GenGet và làm theo các bước sau.
 
-  - type: textarea
-    id: screenshots
-    attributes:
-      label: Screenshots / Recordings
-      description: Drag and drop screenshots or screen recordings here if applicable.
-    validations:
-      required: false
+        **Hàng chờ → Gặp lỗi → Bấm biểu tượng Nhật ký → Sao chép nhật ký**
 
-  - type: textarea
-    id: additional
-    attributes:
-      label: Additional Context
-      description: Add any other context or notes about the problem.
+        Dán nội dung vào ô bên dưới. Bạn nhớ kiểm tra và xoá thông tin riêng tư trước khi gửi vì báo lỗi trên GitHub được hiển thị công khai.
+      placeholder: Dán nhật ký vào đây nếu có.
+      render: text
     validations:
       required: false

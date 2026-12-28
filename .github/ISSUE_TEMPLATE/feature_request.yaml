@@ -1,50 +1,42 @@
-name: Feature request
-description: Suggest features you want to add or suggest to modify existing features
-title: "[Feature] "
-labels: [enhancement]
+name: Góp ý tính năng
+description: Đề xuất tính năng mới hoặc góp ý để GenGet dễ dùng hơn.
+title: "[Góp ý] "
+labels: ["enhancement"]
+
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to make us better!
+        Cảm ơn bạn đã góp ý cho GenGet.
+
+        Bạn cứ mô tả theo cách của mình. Chỉ cần cho mình biết bạn muốn làm gì và điều đó sẽ giúp ích cho bạn ra sao.
 
   - type: textarea
-    id: description
+    id: suggestion
     attributes:
-      label: Describe the feature
-      description: A clear and concise description of what the feature is
+      label: Bạn muốn GenGet có thêm hoặc thay đổi điều gì?
+      description: Bạn có thể đề xuất tính năng mới hoặc góp ý về một tính năng đang có.
       placeholder: |
-        A Quick Settings tile to quick download from the clipboard, long press to open the download panel.
+        Mình muốn GenGet có thể...
     validations:
       required: true
 
   - type: textarea
-    id: reasons
+    id: reason
     attributes:
-      label: Reason for adding
-      description: Explain why this feature would be useful to you
+      label: Tính năng này sẽ giúp gì cho bạn?
+      description: Bạn thường dùng GenGet trong trường hợp nào và đang gặp bất tiện gì?
       placeholder: |
-        For devices that don't have the copy popup, quickly download the video/audio from the Quick Settings tile and save lots of time.
+        Hiện tại, mỗi khi muốn... mình phải...
+        Nếu có tính năng này, mình sẽ...
     validations:
       required: true
 
   - type: textarea
     id: examples
     attributes:
-      label: Example(s)
-      description: Post screenshots/drawings/links/etc of the feature request, or proof-of-concept images about the feature
-      placeholder: |
-        anywhere_toggle.jpg
-        quicktiles_toggle.jpg
-    validations:
-      required: false
-
-  - type: textarea
-    id: additional
-    attributes:
-      label: Additional context
-      description: Add any other context about the feature here
-      placeholder: |
-        Existing solutions (code or repositories)
+      label: Hình ảnh hoặc ví dụ minh hoạ
+      description: Nếu từng thấy tính năng tương tự ở ứng dụng khác, bạn có thể gửi ảnh chụp màn hình hoặc đường dẫn để mình tham khảo.
+      placeholder: Bạn có thể bỏ qua ô này nếu không có ví dụ.
     validations:
       required: false

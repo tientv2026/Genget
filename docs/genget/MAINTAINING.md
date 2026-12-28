@@ -34,6 +34,7 @@ Không dùng lại tag của upstream (`v1.9.2` đã có sẵn trong fork).
 - Ngôn ngữ lần đầu: cài mới phải thấy "Chào mừng đến với GenGet" ngay lần mở đầu, không phải sau khi mở lại. Kiểm chữ trên màn hình, đừng chỉ kiểm `cmd locale get-app-locales`.
 - Dán link vào ô tìm kiếm rồi bấm Enter bằng bàn phím: bản gốc YTDLnis 1.9.2 crash ở bảng tải xuống; GenGet sửa bằng `GenGetSafeNestedScrollView` (giữ khi gộp upstream).
 - Giới thiệu: Ủng hộ (`tientv.com/ung-ho`) và Trang web TienTV thay cho Discord/Telegram của YTDLnis (không đưa Zalo); nút "Mở hướng dẫn" ở màn chào trỏ `https://tientv.com/phan-mem/genget`. Khi gộp upstream mà `root_preferences.xml` hay `WelcomeGuideFragment.kt` xung đột, giữ bản GenGet.
+- README, ảnh `docs/screenshots/`, `fastlane/metadata/android/en-US/` (ảnh, mô tả, icon), `.github/ISSUE_TEMPLATE/`, `.github/FUNDING.yml` là của GenGet: gộp upstream mà xung đột thì giữ bản GenGet. Ảnh chụp lại bằng máy ảo genget35 (chế độ tối, thanh trạng thái demo 9:00).
 
 ## Khoá ký
 Khoá ở `D:\GenGet\keys\` (ngoài repo). **Mất khoá = người dùng không cập nhật được nữa, phải gỡ cài lại.** Sao lưu cả thư mục này vào nơi an toàn (USB/ổ mã hoá), không đưa lên git.

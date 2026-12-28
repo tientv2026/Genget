@@ -1,11 +1,10 @@
 blank_issues_enabled: false
+
 contact_links:
-  - name: GitHub discussions
-    url: https://github.com/deniscerri/ytdlnis/discussions
-    about: Discuss or ask questions here
-  - name: Telegram group
-    url: https://t.me/ytdlnis
-    about: You can also chat or ask questions here
-  - name: Discord server
-    url: https://discord.gg/WW3KYWxAPm
-    about: You can also chat or ask questions here
+  - name: Hướng dẫn dùng GenGet
+    url: https://tientv.com/phan-mem/genget
+    about: Xem cách cài đặt, tải video, tải nhạc và cập nhật GenGet.
+
+  - name: Trang web TienTV
+    url: https://tientv.com
+    about: Liên hệ với Tiên và xem thêm các phần mềm, bài viết hướng dẫn trên TienTV.
