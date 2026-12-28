@@ -30,7 +30,7 @@ Không dùng lại tag của upstream (`v1.9.2` đã có sẵn trong fork).
 4. App đã cài đọc `https://api.github.com/repos/tientv2026/Genget/releases` và báo có bản mới. Tag có `beta` → bản thử nghiệm (chỉ ai bật kênh beta mới nhận).
 
 ## Kiểm thử trên máy ảo
-- Máy ảo riêng của GenGet: `genget35` (Android 15) và `genget30` (Android 11) trong `D:\Android\avd` (`ANDROID_AVD_HOME`). Các máy `gentube*` là của dự án GenTube, đừng dùng.
+- Máy ảo riêng của GenGet: `genget35` (Android 15) và `genget30` (Android 11) trong `D:\Android\avd` (`ANDROID_AVD_HOME`). Các máy `gentube*` là của dự án GenTube, đừng dùng. Máy GenTube có thể đang chiếm cổng 5600: chạy GenGet ở `-port 5610` và kiểm `adb -s emulator-5610 emu avd name` trước khi bấm.
 - Ngôn ngữ lần đầu: cài mới phải thấy "Chào mừng đến với GenGet" ngay lần mở đầu, không phải sau khi mở lại. Kiểm chữ trên màn hình, đừng chỉ kiểm `cmd locale get-app-locales`.
 - Dán link vào ô tìm kiếm rồi bấm Enter bằng bàn phím: bản gốc YTDLnis 1.9.2 crash ở bảng tải xuống; GenGet sửa bằng `GenGetSafeNestedScrollView` (giữ khi gộp upstream).
 - Giới thiệu: Ủng hộ (`tientv.com/ung-ho`) và Trang web TienTV thay cho Discord/Telegram của YTDLnis (không đưa Zalo); nút "Mở hướng dẫn" ở màn chào trỏ `https://tientv.com/phan-mem/genget`. Khi gộp upstream mà `root_preferences.xml` hay `WelcomeGuideFragment.kt` xung đột, giữ bản GenGet.

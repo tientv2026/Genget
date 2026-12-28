@@ -4,8 +4,8 @@ Fork of [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) (Android, Ko
 Remotes: `origin` = tientv2026/Genget, `upstream` = deniscerri/ytdlnis. Bảo trì, gộp upstream, phát hành: `docs/genget/MAINTAINING.md`.
 
 ## Trạng thái
-- 2026-12-27: v1.9.2.5: Giới thiệu bỏ Discord/Telegram của YTDLnis, thay bằng Ủng hộ (tientv.com/ung-ho) và Trang web TienTV (không đưa Zalo, theo lời anh); nút "Mở hướng dẫn" trỏ https://tientv.com/phan-mem/genget. Đã bấm thử trên Android 15: 3 link mở đúng; từ 1.9.2.4 app báo bản mới, hiện ghi chú tiếng Việt, cập nhật lên 1.9.2.5 được (lần đầu phải cấp quyền rồi bấm lại).
-- Trang hướng dẫn GenGet trên TienTV (loại Phần mềm, slug genget, việc #6) đang chờ anh duyệt. Anh cần điền link tải, phiên bản, dung lượng. Chưa đăng thì link tạm chuyển sang /phan-mem-hay.
-- v1.9.2.4: tiếng Việt ngay lần mở đầu; sửa crash khi bấm Enter bằng bàn phím; thư mục Download/GenGet; ghi chú phát hành ở `docs/genget/release-notes/`.
-- Mẫu lệnh: anh quyết giữ biểu tượng ">" như cũ.
-- Bước tiếp: anh cài thử trên điện thoại thật (arm64); sao lưu khoá ký ở `D:\GenGet\keys\`.
+- 2026-12-28: GitHub: README tiếng Việt (Codex viết, Claude đối chiếu app), 9 ảnh thật ở `docs/screenshots/` (lưu ý `.gitignore` chặn `*.png`, phải `git add -f`), fastlane đổi sang GenGet (tên, mô tả, 8 ảnh, icon mới), mẫu báo lỗi tiếng Việt, FUNDING → tientv.com/ung-ho; repo: mô tả tiếng Việt, homepage tientv.com/phan-mem/genget, 10 topic, đã bật Issues.
+- v1.9.2.5: Giới thiệu có Ủng hộ + Trang web TienTV (không Zalo); nút "Mở hướng dẫn" → tientv.com/phan-mem/genget. Anh đã thử app, tạm ổn.
+- Trang hướng dẫn GenGet trên TienTV (việc #6) chờ anh duyệt và điền link tải/phiên bản/dung lượng; chưa đăng thì link chuyển sang /phan-mem-hay.
+- Thấy khi chụp ảnh (2026-12-28, Android 15 máy ảo): tải YouTube 1080p60 dừng ở 7,5% vì lỗi HTTP; 480p và chỉ âm thanh tải trọn. Chưa điều tra.
+- Máy ảo GenTube có thể chiếm cổng 5600: GenGet dùng cổng 5610 trở lên, kiểm `adb emu avd name` trước khi bấm. Bước tiếp: sao lưu khoá `D:\GenGet\keys\`.
